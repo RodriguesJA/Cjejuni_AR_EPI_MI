@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_format_value_labels",
+  "source_file": "rodrigues_etal_2021_SAS.sas",
+  "source_blob_sha": "7d9a49a2116bbdf66555a037a83ea81d3a48450a",
+  "source_commit": "bbcc4dc5bf9ae329bbf7f4f69e96385cb46e90ec",
+  "notes": "Lines 15-87 of rodrigues_etal_2021_SAS.sas (the PROC FORMAT block of value labels), copied byte-for-byte; autoexec only caps rows."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-29T12:36:37.511549Z",
+  "_captured_run_id": "r_98de7e9ffca944a58cd20ee660715f7c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT yesno defined (2 ranges).",
+    "NOTE: FORMAT CountyOne defined (15 ranges).",
+    "NOTE: FORMAT tetvscipnomacro defined (2 ranges)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
